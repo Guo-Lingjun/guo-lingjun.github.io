@@ -109,3 +109,11 @@ body { font-family: Arial, Helvetica, sans-serif; font-size: 15px; line-height: 
 .academic-intro__text p { margin: 0; line-height: 1.7; }
 .academic-intro__photo { display: block; width: 170px; height: auto; max-height: 230px; object-fit: cover; border-radius: 3px; flex: 0 0 auto; }
 @media (max-width: 520px) { .academic-intro { gap: 1rem; } .academic-intro__photo { width: 110px; max-height: 155px; } }
+
+/* Compact itemized publications and presentations */
+.archive .compact-academic-list { list-style-type: disc; padding-left: 1.45rem; margin: .4rem 0 1.1rem; }
+.archive .compact-academic-list > li { display: list-item; margin: 0 0 .65rem; padding: 0; line-height: 1.5; }
+.compact-entry__title { font-weight: 600; }
+.compact-entry__links { white-space: normal; }
+.compact-entry__links a { font-weight: 400; }
+.compact-entry__award { display: block; font-size: .93em; }
