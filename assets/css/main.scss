@@ -101,3 +101,11 @@ body { font-family: Arial, Helvetica, sans-serif; font-size: 15px; line-height: 
 .greedy-nav .masthead__menu-item--lg a { font-weight: 400; }
 .greedy-nav .visible-links li.selected a { color: #222; font-weight: 600; }
 @media(max-width: 650px) { #main { padding: 1rem 16px 2rem; } .masthead__inner-wrap { padding: .3rem 12px; } .archive h1:not(.page__title) { font-size: 1.75rem; } }
+
+/* Homepage portrait, aligned with academic introduction */
+.academic-intro { display: flex; align-items: flex-start; justify-content: space-between; gap: 2rem; margin: .3rem 0 1.5rem; }
+.academic-intro__text { flex: 1 1 auto; min-width: 0; }
+.academic-intro__text h1 { margin: 0 0 .55rem !important; }
+.academic-intro__text p { margin: 0; line-height: 1.7; }
+.academic-intro__photo { display: block; width: 170px; height: auto; max-height: 230px; object-fit: cover; border-radius: 3px; flex: 0 0 auto; }
+@media (max-width: 520px) { .academic-intro { gap: 1rem; } .academic-intro__photo { width: 110px; max-height: 155px; } }
