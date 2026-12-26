@@ -140,3 +140,9 @@ body { font-family: Arial, Helvetica, sans-serif; font-size: 15px; line-height: 
 /* Subtle vertical divider between portrait and introductory details */
 .academic-intro__text { border-left: 1px solid #d8d8d8; padding-left: 1.5rem; }
 @media (max-width: 520px) { .academic-intro__text { padding-left: .85rem; } }
+
+/* Center the portrait/introduction separator within the available space */
+.academic-intro { position: relative; }
+.academic-intro::before { content: ""; position: absolute; left: 50%; top: 8%; bottom: 8%; width: 1px; background: #d8d8d8; transform: translateX(-50%); }
+.academic-intro__text { border-left: none; padding-left: 0; }
+@media (max-width: 520px) { .academic-intro::before { left: 44%; } }
