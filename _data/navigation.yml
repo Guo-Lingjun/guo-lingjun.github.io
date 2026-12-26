@@ -1,9 +1,6 @@
 main:
-  - title: "Publications"
+  - title: "Publications and Presentations"
     url: /publications/
-
-  - title: "Presentations"
-    url: /talks/
 
   - title: "CV"
     url: /cv/
