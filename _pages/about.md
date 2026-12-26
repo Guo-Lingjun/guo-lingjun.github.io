@@ -5,13 +5,17 @@ permalink: /
 author_profile: false
 ---
 
-# Lingjun Guo
-
-**Lingjun Guo** [ [Curriculum Vitae](/cv/) ]  
-Ph.D. Candidate in Industrial and Systems Engineering  
-[Lehigh University](https://www.lehigh.edu/)  
-Bethlehem, Pennsylvania, USA  
-Email: [lig423@lehigh.edu](mailto:lig423@lehigh.edu)
+<div class="academic-intro">
+  <div class="academic-intro__text">
+    <h1>Lingjun Guo</h1>
+    <p>Ph.D. Candidate in Industrial and Systems Engineering<br>
+    <a href="https://www.lehigh.edu/">Lehigh University</a><br>
+    Bethlehem, Pennsylvania, USA<br>
+    Email: <a href="mailto:lig423@lehigh.edu">lig423@lehigh.edu</a><br>
+    <a href="/cv/">Curriculum Vitae</a></p>
+  </div>
+  <img class="academic-intro__photo" src="{{ '/images/headshot.png' | relative_url }}" alt="Portrait of Lingjun Guo">
+</div>
 
 ## Short Bio
 
