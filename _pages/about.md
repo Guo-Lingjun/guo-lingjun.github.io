@@ -32,6 +32,14 @@ I am a student member of the [OptML Lab](https://optml.lehigh.edu).
 - **M.Eng. in Industrial and Operations Engineering**, University of Michigan, Ann Arbor, 2023
 - **B.S. in Applied Mathematics**, Fudan University, 2020
 
+## Selected Publications
+
+- [Progressively Sampled Equality-Constrained Optimization](https://guo-lingjun.github.io/files/2025progressive-sampling.pdf) — winner of the 2026 Van Hoesen Family Best Publication Competition.
+- [A Local-Linearly Convergent Algorithm for Nonconvex Equality-Constrained Optimization](https://guo-lingjun.github.io/files/2608.12665v1.pdf).
+- [A Quadratic Penalty Method for Nonconvex Stochastic Constrained Optimization](https://guo-lingjun.github.io/files/2026-quadratic-penalty.pdf) — working paper.
+
+See the full [publication list](/publications/).
+
 ## Contact
 
 Email: [lig423@lehigh.edu](mailto:lig423@lehigh.edu)  
