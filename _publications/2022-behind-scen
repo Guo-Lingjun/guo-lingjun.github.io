@@ -2,7 +2,7 @@
 title: "Behind the scenes of gradient descent: A trajectory analysis via basis function decomposition"
 collection: publications
 category: conferences
-authors: "Lingjun Guo, Jianhao Ma, and Salar Fattahi"
+authors: "Jianhao Ma, Lingjun Guo, and Salar Fattahi"
 venue: "International Conference on Learning Representations (ICLR)"
 date: 2023-04-10
 paperurl: "https://guo-lingjun.github.io/files/2022-behind-scen.pdf"
