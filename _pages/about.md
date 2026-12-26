@@ -12,7 +12,7 @@ Lehigh University
 
 ## Short Bio
 
-I am a Ph.D. candidate in the Department of Industrial and Systems Engineering at Lehigh University, advised by [Professor Frank E. Curtis](https://engineering.lehigh.edu/ise/faculty/frank-curtis) and [Professor Daniel P. Robinson](https://engineering.lehigh.edu/ise/faculty/daniel-robinson). My research focuses on designing theoretically rigorous and computationally efficient algorithms for continuous, smooth, stochastic constrained optimization. I am particularly interested in methods that use sampled function values and gradients efficiently, with applications in machine learning and scientific computing.
+I am a Ph.D. candidate in the Department of Industrial and Systems Engineering at Lehigh University, advised by Professor Frank E. Curtis and Professor Daniel P. Robinson. My research focuses on designing theoretically rigorous and computationally efficient algorithms for continuous, smooth, stochastic constrained optimization. I am particularly interested in methods that use sampled function values and gradients efficiently, with applications in machine learning and scientific computing.
 
 Before joining Lehigh, I received an M.Eng. in Industrial and Operations Engineering from the University of Michigan, Ann Arbor, and a B.S. in Applied Mathematics from Fudan University.
 
