@@ -35,4 +35,4 @@ I am a student member of the [OptML Lab](https://optml.lehigh.edu).
 ## Contact
 
 Email: [lig423@lehigh.edu](mailto:lig423@lehigh.edu)  
-[GitHub](https://github.com/Guo-Lingjun) · [Curriculum Vitae](/cv/)
+[Google Scholar](https://scholar.google.com/citations?user=4dZktB4AAAAJ&hl=en) · [GitHub](https://github.com/Guo-Lingjun) · [Curriculum Vitae](/cv/)
