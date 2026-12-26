@@ -36,7 +36,7 @@ I am a student member of the [OptML Lab](https://optml.lehigh.edu).
 
 - [Progressively Sampled Equality-Constrained Optimization](https://guo-lingjun.github.io/files/2025progressive-sampling.pdf) — winner of the 2026 Van Hoesen Family Best Publication Competition.
 - [A Local-Linearly Convergent Algorithm for Nonconvex Equality-Constrained Optimization](https://guo-lingjun.github.io/files/2608.12665v1.pdf).
-- [A Quadratic Penalty Method for Nonconvex Stochastic Constrained Optimization](https://guo-lingjun.github.io/files/2026-quadratic-penalty.pdf) — working paper.
+- [A Stochastic Quadratic Penalty Method for Constrained Optimization](https://arxiv.org/pdf/2612.33247) — submitted.
 
 See the full [publication list](/publications/).
 
