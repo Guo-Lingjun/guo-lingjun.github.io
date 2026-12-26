@@ -41,3 +41,41 @@
     "vendor/font-awesome/solid",
     "vendor/font-awesome/brands"
 ;
+
+
+/* Clean, text-forward academic homepage styling */
+html { scroll-behavior: smooth; }
+body {
+  background: #fff;
+  color: #242424;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.7;
+}
+#main { max-width: 960px; margin: 0 auto; padding-top: 1.5em; }
+.masthead { background: #fff; border-bottom: 1px solid #e8e8e8; box-shadow: none; }
+.masthead__inner-wrap { max-width: 960px; padding: .65em 1em; }
+.greedy-nav { background: transparent; }
+.greedy-nav a, .greedy-nav .visible-links a { color: #333; font-size: .92em; font-weight: 500; }
+.greedy-nav a:hover, .greedy-nav .visible-links a:hover { color: #155b96; }
+.page { float: none; width: 100%; margin: 0 auto; padding: 0 1em; }
+.page__inner-wrap { float: none; width: 100%; }
+.page__content { font-size: 1em; line-height: 1.75; }
+.page__content h1 { color: #202020; font-size: 2.15em; font-weight: 600; letter-spacing: -.035em; margin: .15em 0 .25em; }
+.page__content h2 { border-bottom: 1px solid #e7e7e7; color: #222; font-size: 1.35em; font-weight: 600; margin-top: 1.8em; padding-bottom: .25em; }
+.page__content p, .page__content li { color: #333; }
+.page__content a { color: #155b96; text-decoration: none; }
+.page__content a:hover { color: #0b3e6b; text-decoration: underline; }
+.page__content ul { margin-top: .35em; }
+.page__content li { margin-bottom: .2em; }
+.sidebar, .author__avatar, .author__content, .author__urls-wrapper { display: none !important; }
+.archive, .archive__item { width: 100%; }
+.archive__item { border-bottom: 1px solid #ededed; padding: .65em 0 .85em; }
+.archive__item-title { font-size: 1.08em; margin-bottom: .2em; }
+.page__footer { background: #fff; border-top: 1px solid #e8e8e8; color: #777; margin-top: 3em; }
+@media screen and (max-width: 600px) {
+  #main { padding-top: .8em; }
+  .page { padding: 0 .75em; }
+  .page__content h1 { font-size: 1.8em; }
+  .masthead__inner-wrap { padding-left: .5em; padding-right: .5em; }
+}
