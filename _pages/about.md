@@ -6,6 +6,7 @@ author_profile: false
 ---
 
 <div class="academic-intro">
+  <img class="academic-intro__photo" src="{{ '/images/headshot.png' | relative_url }}" alt="Portrait of Lingjun Guo">
   <div class="academic-intro__text">
     <h1>Lingjun Guo</h1>
     <p>Ph.D. Candidate in Industrial and Systems Engineering<br>
@@ -14,7 +15,6 @@ author_profile: false
     Email: <a href="mailto:lig423@lehigh.edu">lig423@lehigh.edu</a><br>
     <a href="/cv/">Curriculum Vitae</a></p>
   </div>
-  <img class="academic-intro__photo" src="{{ '/images/headshot.png' | relative_url }}" alt="Portrait of Lingjun Guo">
 </div>
 
 ## Short Bio
