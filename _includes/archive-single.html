@@ -41,7 +41,8 @@
     {% if post.collection == 'publications' %}
       {% if post.authors %}<p class="archive__item-excerpt">{{ post.authors }}</p>{% endif %}
       <p class="page__meta">
-        {% if post.venue %}<em>{{ post.venue }}</em>{% elsif post.status %}{{ post.status }}{% endif %}
+        {% if post.venue %}<em>{{ post.venue }}</em>{% endif %}
+        {% if post.status %}{% if post.venue %} · {% endif %}{{ post.status }}{% endif %}
         {% if post.date %}{% if post.venue or post.status %}, {% endif %}{{ post.date | date: "%Y" }}{% endif %}
       </p>
       {% if post.award %}<p class="archive__item-excerpt"><strong>{{ post.award }}</strong></p>{% endif %}
@@ -59,7 +60,8 @@
       <p class="archive__item-links">
         {% if post.paperurl %}<a href="{{ post.paperurl }}">Paper</a>{% endif %}
         {% if post.slidesurl %}{% if post.paperurl %} · {% endif %}<a href="{{ post.slidesurl }}">Slides</a>{% endif %}
-        {% if post.bibtexurl %}{% if post.paperurl or post.slidesurl %} · {% endif %}<a href="{{ post.bibtexurl }}">BibTeX</a>{% endif %}
+        {% if post.arxivurl %}{% if post.paperurl or post.slidesurl %} · {% endif %}<a href="{{ post.arxivurl }}">arXiv</a>{% endif %}
+      {% if post.bibtexurl %}{% if post.paperurl or post.slidesurl or post.arxivurl %} · {% endif %}<a href="{{ post.bibtexurl }}">BibTeX</a>{% endif %}
       </p>
     {% endif %}
   </article>
