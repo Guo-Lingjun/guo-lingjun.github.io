@@ -117,3 +117,13 @@ body { font-family: Arial, Helvetica, sans-serif; font-size: 15px; line-height: 
 .compact-entry__links { white-space: normal; }
 .compact-entry__links a { font-weight: 400; }
 .compact-entry__award { display: block; font-size: .93em; }
+
+/* CV section dividers and condensed education */
+.archive hr { border: 0; border-top: 1px solid #ddd; margin: 1.35rem 0 .8rem; }
+.archive .cv-education-list { margin: .25rem 0 .85rem; padding-left: 1.4rem; }
+.archive .cv-education-list li { margin: 0 0 .32rem; line-height: 1.5; }
+.cv-education-detail { color: #555; font-size: .94em; }
+/* Larger portrait on the left of the homepage introduction */
+.academic-intro { justify-content: flex-start; align-items: center; gap: 2.1rem; }
+.academic-intro__photo { width: 235px; max-height: 320px; }
+@media (max-width: 520px) { .academic-intro { align-items: flex-start; gap: 1rem; } .academic-intro__photo { width: 135px; max-height: 195px; } }
