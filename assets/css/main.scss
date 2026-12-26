@@ -146,3 +146,7 @@ body { font-family: Arial, Helvetica, sans-serif; font-size: 15px; line-height: 
 .academic-intro::before { content: ""; position: absolute; left: 50%; top: 8%; bottom: 8%; width: 1px; background: #d8d8d8; transform: translateX(-50%); }
 .academic-intro__text { border-left: none; padding-left: 0; }
 @media (max-width: 520px) { .academic-intro::before { left: 44%; } }
+
+/* Restore the original homepage portrait dimensions */
+.academic-intro__photo { width: 170px; max-height: 230px; }
+@media (max-width: 520px) { .academic-intro__photo { width: 110px; max-height: 155px; } }
