@@ -40,10 +40,18 @@
 
     {% if post.collection == 'publications' %}
       {% if post.authors %}<p class="archive__item-excerpt">{{ post.authors }}</p>{% endif %}
+      {% assign show_venue = false %}
+      {% if post.venue %}
+        {% if post.category == 'conferences' %}
+          {% assign show_venue = true %}
+        {% elsif post.status contains 'Accepted' %}
+          {% assign show_venue = true %}
+        {% endif %}
+      {% endif %}
       <p class="page__meta">
-        {% if post.venue and (post.category == 'conferences' or post.status contains 'Accepted') %}<em>{{ post.venue }}</em>{% endif %}
-        {% if post.status %}{% if post.venue and (post.category == 'conferences' or post.status contains 'Accepted') %} · {% endif %}{{ post.status }}{% endif %}
-        {% if post.date %}{% if post.status or (post.venue and (post.category == 'conferences' or post.status contains 'Accepted')) %}, {% endif %}{{ post.date | date: "%Y" }}{% endif %}
+        {% if show_venue %}<em>{{ post.venue }}</em>{% endif %}
+        {% if post.status %}{% if show_venue %} · {% endif %}{{ post.status }}{% endif %}
+        {% if post.date %}{% if show_venue or post.status %}, {% endif %}{{ post.date | date: "%Y" }}{% endif %}
       </p>
       {% if post.award %}<p class="archive__item-excerpt"><strong>{{ post.award }}</strong></p>{% endif %}
     {% elsif post.collection == 'teaching' %}
