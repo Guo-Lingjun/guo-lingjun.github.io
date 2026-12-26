@@ -43,16 +43,20 @@ Skills
 
 Publications
 ======
-  <ul>{% for post in site.publications reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
+<ul class="compact-academic-list">
+{% for post in site.publications reversed %}
+  {% include compact-publication.html %}
+{% endfor %}
+</ul>
+
 Presentations
 ======
-  <ul>{% for post in site.talks reversed %}
-    {% include archive-single-talk-cv.html  %}
-  {% endfor %}</ul>
-  
+<ul class="compact-academic-list">
+{% for post in site.talks reversed %}
+  {% include compact-talk.html %}
+{% endfor %}
+</ul>
+
 Teaching
 ======
   <ul>{% for post in site.teaching reversed %}
