@@ -1,0 +1,22 @@
+{% assign show_venue = false %}
+{% if post.venue %}
+  {% if post.category == 'conferences' or post.status contains 'Accepted' %}
+    {% assign show_venue = true %}
+  {% endif %}
+{% endif %}
+<li class="compact-entry">
+  <a class="compact-entry__title" href="{% if post.paperurl %}{{ post.paperurl }}{% else %}{{ post.url | relative_url }}{% endif %}">{{ post.title }}</a>.
+  {% if post.authors %}<span class="compact-entry__authors">{{ post.authors | replace: "Lingjun Guo", "<strong>Lingjun Guo</strong>" }}</span>.{% endif %}
+  {% if show_venue %}<em>{{ post.venue }}</em>.{% endif %}
+  {% if post.status %}<span>{{ post.status }}</span>.{% endif %}
+  {% if post.date %}<span>{{ post.date | date: "%Y" }}</span>.{% endif %}
+  {% if post.paperurl or post.slidesurl or post.arxivurl or post.bibtexurl %}
+    <span class="compact-entry__links">
+      {% if post.paperurl %}[<a href="{{ post.paperurl }}">Paper</a>]{% endif %}
+      {% if post.slidesurl %}[<a href="{{ post.slidesurl }}">Slides</a>]{% endif %}
+      {% if post.arxivurl %}[<a href="{{ post.arxivurl }}">arXiv</a>]{% endif %}
+      {% if post.bibtexurl %}[<a href="{{ post.bibtexurl }}">BibTeX</a>]{% endif %}
+    </span>
+  {% endif %}
+  {% if post.award %}<span class="compact-entry__award"><strong>{{ post.award }}</strong></span>{% endif %}
+</li>

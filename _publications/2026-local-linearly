@@ -2,7 +2,10 @@
 title: "A Local-Linearly Convergent Algorithm for Nonconvex Equality-Constrained Optimization"
 collection: publications
 category: manuscripts
+authors: "Frank E. Curtis, Lingjun Guo, and Daniel P. Robinson"
+status: "Under review"
 date: 2026-08-12
-paperurl: 'https://guo-lingjun.github.io/files/2608.12665v1.pdf'
-bibtexurl: 'https://guo-lingjun.github.io/files/2026-local-linearly.bib'
+paperurl: "https://guo-lingjun.github.io/files/2608.12665v1.pdf"
+arxivurl: "https://arxiv.org/abs/2608.12665"
+bibtexurl: "https://guo-lingjun.github.io/files/2026-local-linearly.bib"
 ---
