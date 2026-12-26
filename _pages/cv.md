@@ -11,7 +11,7 @@ redirect_from:
 
 Education
 ======
-* Ph.D Candidate in ISE, Lehigh University,
+* Ph.D. Candidate in Industrial and Systems Engineering, Lehigh University,
   * Dissertation committee: Frank Curtis, Daniel Robinson, Akwum Onwunta, [George Lan](https://sites.gatech.edu/guanghui-lan/)
 * M.Eng. in IOE, University of Michigan, Ann Arbor, 2023
   * Advisor: [Salar Fattahi](https://fattahi.engin.umich.edu/) 
@@ -47,7 +47,7 @@ Publications
     {% include archive-single-cv.html %}
   {% endfor %}</ul>
   
-Talks
+Presentations
 ======
   <ul>{% for post in site.talks reversed %}
     {% include archive-single-talk-cv.html  %}
