@@ -5,7 +5,7 @@
   {% endif %}
 {% endif %}
 <li class="compact-entry">
-  <a class="compact-entry__title" href="{{ post.paperurl | default: post.url | relative_url }}">{{ post.title }}</a>.
+  <a class="compact-entry__title" href="{% if post.paperurl %}{{ post.paperurl }}{% else %}{{ post.url | relative_url }}{% endif %}">{{ post.title }}</a>.
   {% if post.authors %}<span class="compact-entry__authors">{{ post.authors | replace: "Lingjun Guo", "<strong>Lingjun Guo</strong>" }}</span>.{% endif %}
   {% if show_venue %}<em>{{ post.venue }}</em>.{% endif %}
   {% if post.status %}<span>{{ post.status }}</span>.{% endif %}
