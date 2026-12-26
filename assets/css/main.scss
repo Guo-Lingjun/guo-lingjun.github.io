@@ -79,3 +79,25 @@ body {
   .page__content h1 { font-size: 1.8em; }
   .masthead__inner-wrap { padding-left: .5em; padding-right: .5em; }
 }
+
+
+/* Reference-inspired compact academic layout: Baoyu Zhou */
+:root { color-scheme: light; }
+body { font-family: Arial, Helvetica, sans-serif; font-size: 15px; line-height: 1.55; }
+#main { max-width: 940px; padding: 1.25rem 24px 3rem; }
+.archive { float: none !important; width: 100% !important; padding: 0 !important; margin: 0 !important; font-size: 15px; line-height: 1.6; }
+.archive > h1.page__title { font-size: 1.7rem; margin: .3rem 0 1.2rem; }
+.archive h1:not(.page__title) { font-size: 2rem; font-weight: 600; margin: .3rem 0 .65rem; color: #222; }
+.archive h2 { font-size: 1.22rem; font-weight: 600; margin: 1.35rem 0 .55rem; border-bottom: none; padding: 0; color: #222; }
+.archive p { margin: .5rem 0 .85rem; }
+.archive ul { margin: .35rem 0 1rem; padding-left: 1.5rem; }
+.archive li { margin-bottom: .22rem; }
+.archive a { color: #235c91; text-decoration: none; }
+.archive a:hover { text-decoration: underline; }
+.masthead { border-bottom: 1px solid #ddd; }
+.masthead__inner-wrap { max-width: 940px; padding: .35rem 24px; }
+.greedy-nav { background: #fff !important; }
+.greedy-nav .visible-links a { font-size: 14px; font-weight: 400; padding: .7rem .65rem; }
+.greedy-nav .masthead__menu-item--lg a { font-weight: 400; }
+.greedy-nav .visible-links li.selected a { color: #222; font-weight: 600; }
+@media(max-width: 650px) { #main { padding: 1rem 16px 2rem; } .masthead__inner-wrap { padding: .3rem 12px; } .archive h1:not(.page__title) { font-size: 1.75rem; } }
