@@ -40,6 +40,12 @@ I am a student member of the [OptML Lab](https://optml.lehigh.edu).
 
 See the full [publication list](/publications/).
 
+## Skills & Interests
+
+- **Technical:** Python, MATLAB, LaTeX.
+- **Languages:** Mandarin Chinese (including Sichuan dialect).
+- **Outside research:** Cooking—especially braised pork ribs, sweet-and-sour pork ribs, and braised pork rice—and making Moka coffee. Still learning!
+
 ## Contact
 
 Email: [lig423@lehigh.edu](mailto:lig423@lehigh.edu)  
