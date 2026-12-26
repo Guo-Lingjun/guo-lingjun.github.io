@@ -51,7 +51,7 @@ I am a student member of the [OptML Lab](https://optml.lehigh.edu).
 
 - [Progressively Sampled Equality-Constrained Optimization](https://guo-lingjun.github.io/files/2025progressive-sampling.pdf) — Under revision; **winner of the 2026 Van Hoesen Family Best Publication Competition**.
 - [A Local-Linearly Convergent Algorithm for Nonconvex Equality-Constrained Optimization](https://guo-lingjun.github.io/files/2608.12665v1.pdf) — Under review.
-- [A Stochastic Quadratic Penalty Method for Constrained Optimization](https://arxiv.org/pdf/2612.33247) — submitted.
+- [A Stochastic Quadratic Penalty Method for Constrained Optimization](https://arxiv.org/pdf/2612.33247) — Submitted.
 
 See the full [Publications and Presentations](/publications/) page.
 
@@ -61,7 +61,7 @@ See the full [Publications and Presentations](/publications/) page.
 
 - **Technical:** Python, MATLAB, LaTeX.
 - **Languages:** Mandarin Chinese (including Sichuan dialect).
-- **Outside research:** Cooking—especially braised pork ribs, sweet-and-sour pork ribs, and braised pork rice—and making Moka coffee. Still learning!
+- **Outside research:** Cooking — especially braised pork ribs, sweet-and-sour pork ribs, and braised pork rice — and making Moka coffee. Still learning!
 
 ---
 
