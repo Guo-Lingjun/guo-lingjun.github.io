@@ -3,6 +3,11 @@ layout: archive
 title: "About Me"
 permalink: /
 author_profile: false
+# List publication record paths in the order they should appear on the homepage.
+selected_publications:
+  - _publications/2025-progressive-sampling
+  - _publications/2026-local-linearly
+  - _publications/2026-quadratic-penalty
 ---
 
 <div class="academic-intro">
@@ -49,9 +54,14 @@ I am a student member of the [OptML Lab](https://optml.lehigh.edu).
 
 ## Selected Publications
 
-- [Progressively Sampled Equality-Constrained Optimization](https://guo-lingjun.github.io/files/2025progressive-sampling.pdf) — Under revision; **winner of the 2026 Van Hoesen Family Best Publication Competition**.
-- [A Local-Linearly Convergent Algorithm for Nonconvex Equality-Constrained Optimization](https://guo-lingjun.github.io/files/2608.12665v1.pdf) — Under review.
-- [A Stochastic Quadratic Penalty Method for Constrained Optimization](https://arxiv.org/pdf/2612.33247) — Submitted.
+<ul>
+{% for publication_path in page.selected_publications %}
+  {% assign post = site.publications | where: "path", publication_path | first %}
+  {% if post %}
+  <li><a href="{% if post.paperurl %}{{ post.paperurl }}{% else %}{{ post.url | relative_url }}{% endif %}">{{ post.title | escape }}</a>{% if post.status %} — {{ post.status | escape }}{% endif %}{% if post.award %}; <strong>{{ post.award | replace_first: "Winner, ", "winner of the " | escape }}</strong>{% endif %}.</li>
+  {% endif %}
+{% endfor %}
+</ul>
 
 See the full [Publications and Presentations](/publications/) page.
 
